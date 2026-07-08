@@ -3,6 +3,8 @@
 Data lake financier complet basé sur Yahoo Finance (yfinance).  
 Projet final — cours Data Lakes & Data Integration, EFREI 2025-2026.
 
+Repository GitHub final : https://github.com/Nathan2412/Projet-DataLake
+
 ---
 
 ## Equipe et livrables
@@ -112,8 +114,8 @@ Consignes du devoir :
 ### Démarrage rapide
 
 ```bash
-git clone <repo-url>
-cd financial-data-lake
+git clone https://github.com/Nathan2412/Projet-DataLake.git
+cd Projet-DataLake
 
 # Démarrer tous les services
 docker compose up -d
@@ -284,7 +286,7 @@ Mesure du 28 juin 2026, période `5d`, pipeline complet, cache désactivé :
 | 100 tickers | 43 164,81 | 25 078,83 | 41,90 % |
 
 Les deux exécutions se sont terminées avec le statut `success` et zéro erreur. Les
-valeurs détaillées sont conservées dans `benchmarks/benchmark_results.json`.
+valeurs détaillées sont conservées dans `livrables/benchmark_ingest_vs_ingest_fast.json`.
 
 > Les temps varient selon la latence réseau vers Yahoo Finance.
 
@@ -293,7 +295,7 @@ valeurs détaillées sont conservées dans `benchmarks/benchmark_results.json`.
 ## Structure du projet
 
 ```
-financial-data-lake/
+Projet-DataLake/
 ├── docker-compose.yml
 ├── config/
 │   └── settings.py              # Configuration centralisée
